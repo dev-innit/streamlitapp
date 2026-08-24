@@ -1,6 +1,6 @@
 import streamlit as st
 
-st.set_page_config(page_title="Hello Streamlit", page_icon=":wave:", layout="wide")
+st.set_page_config(page_title="Hello Streamlit", page_icon=":cry:", layout="wide")
 
 st.write("STREAMLIT DATA APP")
 
